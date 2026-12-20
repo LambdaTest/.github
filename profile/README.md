@@ -59,7 +59,7 @@ Every stage of testing, in one platform: plan, author, execute, and analyze, wit
 | **[App Automation](https://www.testmuai.com/app-automation/)** | Appium, Espresso, XCUITest, and Flutter on real and virtual devices | [Get started](https://www.testmuai.com/support/docs/getting-started-with-appium-testing/) |
 | **[SmartUI](https://www.testmuai.com/visual-testing-tool/)** | AI-native visual testing with visual diffing and root cause analysis | [Get started](https://www.testmuai.com/support/docs/smart-visual-regression-testing/) |
 | **[Accessibility Testing](https://www.testmuai.com/accessibility-testing/)** | WCAG, ADA, and Section 508 compliance testing | [Get started](https://www.testmuai.com/support/docs/accessibility-testing/) |
-| **[Browser Cloud](https://www.testmuai.com/browser-cloud/)** | Browser infrastructure for AI agents. Sessions on demand, at scale | [Get started](https://www.testmuai.com/support/docs/what-is-browser-cloud/) |
+| **[TestMu Embody](https://www.testmuai.com/embody/)** | Real machines and browsers for AI agents. Real iPhones and Android phones, emulators, the iOS Simulator, macOS, Linux and cloud Chrome ([GitHub](https://github.com/LambdaTest/embody)) | [Get started](https://www.testmuai.com/support/docs/embody-overview/) |
 
 ### Analysis
 
